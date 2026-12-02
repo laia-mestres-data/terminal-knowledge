@@ -6,6 +6,10 @@
     {
       "option": "ls",
       "description": "Amb aixo pots veure el contingut del directori"
+    },
+    {
+      "option": "cd",
+      "description": "Canvia de directori (change directory)"
     }
   ]
 }

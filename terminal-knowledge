@@ -1069,7 +1069,7 @@ home_menu() {
       block_title "$start" 'TERMINAL'
       block_title "$((start+4))" 'KNOWLEDGE'
     else block_title "$start" 'TERMINAL KNOWLEDGE'; fi
-    center_line "$((start+title_rows+1))" "Cristina's knowledge" "$RED$BOLD"
+    center_line "$((start+title_rows+1))" "Laia's knowledge" "$RED$BOLD"
     center_line "$((start+title_rows+3))" 'Tu biblioteca de comandos Linux' "$BLUE"
     center_line "$((start+title_rows+4))" "${#TOOL_TITLES[@]} fichas guardadas en JSON" "$DARKGRAY"
     menu_y=$((start+title_rows+7))

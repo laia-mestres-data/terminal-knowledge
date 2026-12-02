@@ -1,0 +1,11 @@
+{
+  "title": "Comandes basiques per WSL",
+  "packages": [],
+  "description": "Aqui estaran les comandes més basiques per poder utilitzar aquesta funcionalitatç",
+  "options": [
+    {
+      "option": "ls",
+      "description": "Amb aixo pots veure el contingut del directori"
+    }
+  ]
+}
